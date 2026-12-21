@@ -3,15 +3,672 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>林川BUILD的个人主页</title>
+    <title>林川BUILD — AI 工具实操派 / 大学生 / 独立自托管构建者</title>
+    
+    <!-- Meta Descriptions & SEO -->
     <meta
       name="description"
-      content="林川BUILD的个人主页：一名大学生，AI 工具实操派，喜欢把开源项目搬到自己的域名上跑起来。"
+      content="林川BUILD (wflbb123) 的个人主页：一名大学生，AI 工具实操派，喜欢把开源项目搬到自己的域名上跑起来。探索前沿 Coding Agents、自托管基础设施与独立数字花园。"
     />
-    <script type="module" crossorigin src="/assets/index-linchuan1.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-DHVA4Xnr.css">
+    <meta name="keywords" content="林川, 林川BUILD, wflbb123, AI工具实操, 开源自建, 自托管, 大学生, Astro博客, Cursor, Docker, VPS, GitHub Pages" />
+    <meta name="author" content="林川BUILD" />
+    <meta name="theme-color" content="#010118" />
+    <link rel="canonical" href="https://wflbb123.github.io/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://wflbb123.github.io/" />
+    <meta property="og:title" content="林川BUILD — AI 工具实操派 / 大学生 / 独立自托管构建者" />
+    <meta property="og:description" content="一名大学生，AI 工具实操派，喜欢把开源项目搬到自己的域名上跑起来。" />
+    <meta property="og:site_name" content="林川BUILD" />
+    <meta property="og:locale" content="zh_CN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:url" content="https://wflbb123.github.io/" />
+    <meta name="twitter:title" content="林川BUILD — AI 工具实操派" />
+    <meta name="twitter:description" content="一名大学生，AI 工具实操派，喜欢把开源项目搬到自己的域名上跑起来。" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/style.css" />
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Ambient Starfield Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Deep Cosmic Lighting Orbs -->
+    <div class="ambient-lighting">
+      <div class="ambient-orb orb-primary"></div>
+      <div class="ambient-orb orb-secondary"></div>
+      <div class="ambient-orb orb-warm"></div>
+    </div>
+
+    <!-- Subtle Geometric Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <!-- Main Site Wrapper -->
+    <div class="site-wrapper">
+      <!-- Top Sticky Navigation Bar -->
+      <header class="navbar" id="navbar">
+        <div class="nav-container">
+          <a href="#top" class="brand">
+            <div class="brand-icon">
+              <!-- Stylized 3-Pillar Monogram Icon -->
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="7" width="4" height="11" rx="2" fill="#ffffff" opacity="0.9" />
+                <rect x="10" y="4" width="4" height="16" rx="2" fill="#4d74ff" />
+                <rect x="17" y="8" width="4" height="10" rx="2" fill="#ffffff" opacity="0.9" />
+                <circle cx="19" cy="4" r="1.8" fill="#ff7a30" />
+              </svg>
+            </div>
+            <div class="brand-meta">
+              <span class="brand-name">
+                林川BUILD
+                <span class="brand-dot" title="Live System Active"></span>
+              </span>
+              <span class="brand-status">AI &amp; Self-Host Builder</span>
+            </div>
+          </a>
+
+          <nav>
+            <ul class="nav-menu">
+              <li><a href="#about" class="nav-link"><span class="num">01</span>关于我</a></li>
+              <li><a href="#projects" class="nav-link"><span class="num">02</span>实操项目</a></li>
+              <li><a href="#principles" class="nav-link"><span class="num">03</span>原则与栈</a></li>
+              <li><a href="#blog" class="nav-link"><span class="num">04</span>博客精选</a></li>
+              <li><a href="#contact" class="nav-link"><span class="num">05</span>联系我</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-actions">
+            <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="btn-cta-nav">
+              <span>阅读博客</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17l9.2-9.2M17 17V8H8" />
+              </svg>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Open Navigation Menu">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main id="top">
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+          <div class="container">
+            <div class="hero-badge-wrap">
+              <span class="hero-badge">
+                <span class="sparkle">✦</span>
+                AI TOOLING &amp; SELF-HOSTING ENTHUSIAST
+              </span>
+            </div>
+
+            <h1 class="hero-headline">
+              LINCHUAN — <span class="electric-glow-text">大学生</span> / AI 工具实操派
+            </h1>
+
+            <p class="hero-subheadline">
+              “一名大学生，AI 工具实操派，喜欢把开源项目搬到<span class="serif-italic">自己的域名</span>上跑起来。”
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary">
+                <span>浏览实操项目 ↘</span>
+              </a>
+              <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                <span>访问技术博客 ↗</span>
+              </a>
+              <a href="https://github.com/wflbb123" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub @wflbb123</span>
+              </a>
+            </div>
+
+            <!-- tutuMochi-style Metric Cards -->
+            <div class="hero-metrics-grid">
+              <div class="metric-card">
+                <div class="metric-number">
+                  <span>01</span>
+                  <span class="metric-accent">执念</span>
+                </div>
+                <div class="metric-title">坚决自托管一切</div>
+                <div class="metric-desc">数据与服务自主可控，把开源项目真正部署在属于自己的数字领地上。</div>
+              </div>
+
+              <div class="metric-card">
+                <div class="metric-number">
+                  <span>24/7</span>
+                  <span class="metric-accent">在线</span>
+                </div>
+                <div class="metric-title">域名稳定跑通</div>
+                <div class="metric-desc">利用 Docker、Nginx 反代与云端基础设施，保障服务随时响应与调用。</div>
+              </div>
+
+              <div class="metric-card">
+                <div class="metric-number">
+                  <span>100%</span>
+                  <span class="metric-warm">实操</span>
+                </div>
+                <div class="metric-title">代码与部署说话</div>
+                <div class="metric-desc">拒绝只在本地浅尝辄止，用真实的域名解析和完整的 CI/CD 落地验证。</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 01: 关于我 (ABOUT) -->
+        <section class="section-padding" id="about">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-tag">01 / 关于我 ABOUT</div>
+              <h2 class="section-title">
+                Hi, I’m <span class="serif-italic">林川</span> (wflbb123)
+              </h2>
+              <p class="section-subtitle">
+                一名探索在代码、模型与自建服务器交汇处的大学生。
+              </p>
+            </div>
+
+            <div class="about-grid">
+              <div class="about-story">
+                <div class="about-highlight-box">
+                  <p>
+                    “我不满足于仅仅把大模型当作聊天框；我更着迷于<strong>把好玩的开源项目与 AI 生产力工具搬到自己的域名上跑起来</strong>。从配置第一条反向代理规则，到排查容器运行状态，真正跑在自己服务器上的代码，才是最具生命力的数字资产。”
+                  </p>
+                </div>
+
+                <div class="about-body">
+                  <p>
+                    身处大语言模型与智能体协同演进的时代，我喜欢保持高密度的动手实操。我把学习的重心放在“如何利用现代化 AI 工具链十倍提升工程效率”以及“如何构建属于个人且安全自主的云端自托管矩阵”。
+                  </p>
+                  <p>
+                    从 Astro 静态博客的自动化流水线，到独立 VPS 上的微服务架构，我在每一个解决报错并最终拿到 <code>200 OK</code> 的瞬间里，体会构建真正的乐趣。
+                  </p>
+                </div>
+              </div>
+
+              <div class="about-pillars">
+                <div class="pillar-card">
+                  <div class="pillar-header">
+                    <span class="pillar-index">01</span>
+                    <h3 class="pillar-title">深度实操 · Hands-on Execution</h3>
+                  </div>
+                  <p class="pillar-desc">
+                    拒绝纸上谈兵。从 Git Clone 到生产上线，亲身走完编译构建、环境编排与公网配置的全流程。
+                  </p>
+                </div>
+
+                <div class="pillar-card">
+                  <div class="pillar-header">
+                    <span class="pillar-index">02</span>
+                    <h3 class="pillar-title">开源自建 · Self-Hosted Autonomy</h3>
+                  </div>
+                  <p class="pillar-desc">
+                    拥抱开源生态，建立自主域名映射，私有化部署核心数据与服务，让技术真正服务于个人工作流。
+                  </p>
+                </div>
+
+                <div class="pillar-card">
+                  <div class="pillar-header">
+                    <span class="pillar-index">03</span>
+                    <h3 class="pillar-title">AI 赋能 · Agentic Workflow</h3>
+                  </div>
+                  <p class="pillar-desc">
+                    熟练运用 Cursor、OpenCode 及各类大模型智能体，将前沿工具深度融入日常研究与工程交付。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 02: 实操与项目 (PROJECTS) -->
+        <section class="section-padding" id="projects">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-tag">02 / 实操与项目 PROJECTS</div>
+              <h2 class="section-title">
+                从开源仓库到<span class="serif-italic">独立域名</span>的跑通实践
+              </h2>
+              <p class="section-subtitle">
+                精选近年来的自建托管、工程化博客、AI 智能体工作流以及开源落地项目。
+              </p>
+            </div>
+
+            <div class="projects-grid">
+              <!-- Project 1 -->
+              <div class="project-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-badge badge-running">Running 24/7</span>
+                    <span class="project-index">01 / 04</span>
+                  </div>
+                  <h3 class="project-title">
+                    开源项目自建与全栈自托管集群
+                    <span class="project-title-en">Self-Hosted Open Source Hub</span>
+                  </h3>
+                  <p class="project-desc">
+                    挑选前沿优质的开源 AI 工具、知识库与生产力服务，利用 Docker Compose 容器编排、Nginx 反向代理、自动化 SSL 证书管理与 Cloudflare 边缘加速，部署于独立云主机与私有域名上，形成安全、稳定可访问的个人全栈服务矩阵。
+                  </p>
+                  <div class="project-tags">
+                    <span class="tag-pill">Docker &amp; Compose</span>
+                    <span class="tag-pill">Nginx Reverse Proxy</span>
+                    <span class="tag-pill">Debian VPS</span>
+                    <span class="tag-pill">SSL / Cloudflare</span>
+                  </div>
+                </div>
+                <div class="project-footer">
+                  <span class="tag-pill" style="border:none; padding:0; color:var(--text-tertiary);">自建架构实践</span>
+                  <div class="project-links">
+                    <a href="https://github.com/wflbb123" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <span>查看 GitHub ↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 2 -->
+              <div class="project-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-badge badge-live">Live in Production</span>
+                    <span class="project-index">02 / 04</span>
+                  </div>
+                  <h3 class="project-title">
+                    Astro 极速工程化静态博客
+                    <span class="project-title-en">Linchuan’s Engineering Blog</span>
+                  </h3>
+                  <p class="project-desc">
+                    基于现代化高性能 Astro 静态站点生成器打造的个人技术博客，部署于专用域名 <code>blog.linchuanbuild.cv</code>。全静态预渲染、零多余客户端 JavaScript 运行时，深度定制代码语法高亮与全站暗色调模式，沉淀每一篇实操硬核排坑指南。
+                  </p>
+                  <div class="project-tags">
+                    <span class="tag-pill">Astro</span>
+                    <span class="tag-pill">TypeScript</span>
+                    <span class="tag-pill">Tailwind CSS</span>
+                    <span class="tag-pill">GitHub Actions CI/CD</span>
+                  </div>
+                </div>
+                <div class="project-footer">
+                  <span class="tag-pill" style="border:none; padding:0; color:var(--text-tertiary);">独立域名博客</span>
+                  <div class="project-links">
+                    <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <span>访问线上博客 ↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 3 -->
+              <div class="project-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-badge badge-experiment">Active Experiment</span>
+                    <span class="project-index">03 / 04</span>
+                  </div>
+                  <h3 class="project-title">
+                    AI 工作流与智能体协同交付实验
+                    <span class="project-title-en">AI Workflows &amp; Coding Agents</span>
+                  </h3>
+                  <p class="project-desc">
+                    深入探索商业前沿大语言模型（Claude 3.5 / GPT-4o）与本地开源模型（Ollama）在工程研发中的落地应用。构建基于多 Agent 协同的代码审查、自动化脚手架生成与端到端 CI 测试闭环，探索一人研发团队的生产力极限。
+                  </p>
+                  <div class="project-tags">
+                    <span class="tag-pill">Coding Agents</span>
+                    <span class="tag-pill">Cursor / OpenCode</span>
+                    <span class="tag-pill">Prompt Architecture</span>
+                    <span class="tag-pill">Automation</span>
+                  </div>
+                </div>
+                <div class="project-footer">
+                  <span class="tag-pill" style="border:none; padding:0; color:var(--text-tertiary);">前沿 Agent 实验</span>
+                  <div class="project-links">
+                    <a href="https://github.com/wflbb123" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <span>探索仓库 ↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project 4 -->
+              <div class="project-card">
+                <div>
+                  <div class="project-top">
+                    <span class="project-badge badge-featured">Featured Portfolio</span>
+                    <span class="project-index">04 / 04</span>
+                  </div>
+                  <h3 class="project-title">
+                    极简个人门户与数字名片
+                    <span class="project-title-en">wflbb123.github.io</span>
+                  </h3>
+                  <p class="project-desc">
+                    受 @tutuMochi 视觉哲学启发的现代化单页个人站点。依托纯原生 HTML5、CSS3 自定义属性系统与轻量级原生 JavaScript，告别沉重的前端打包依赖，以 60FPS 粒子交互与深邃宇宙蓝质感，直接向全球 GitHub Pages 高速分发。
+                  </p>
+                  <div class="project-tags">
+                    <span class="tag-pill">HTML5 &amp; CSS3</span>
+                    <span class="tag-pill">Vanilla JavaScript</span>
+                    <span class="tag-pill">Canvas 60FPS</span>
+                    <span class="tag-pill">GitHub Pages</span>
+                  </div>
+                </div>
+                <div class="project-footer">
+                  <span class="tag-pill" style="border:none; padding:0; color:var(--text-tertiary);">高美感自适应</span>
+                  <div class="project-links">
+                    <a href="https://github.com/wflbb123/wflbb123.github.io" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                      <span>项目源码 ↗</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 03: 原则与工具栈 (PRINCIPLES & STACK) -->
+        <section class="section-padding" id="principles">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-tag">03 / 原则与工具栈 PRINCIPLES &amp; STACK</div>
+              <h2 class="section-title">
+                以<span class="serif-italic">实操为先</span>的设计与构建准则
+              </h2>
+              <p class="section-subtitle">
+                在探索开源项目和自建部署的过程中，我始终遵循的三条核心方法论。
+              </p>
+            </div>
+
+            <!-- tutuMochi-style Principles -->
+            <div class="principles-grid">
+              <div class="principle-card">
+                <div class="principle-glyph">
+                  造 <span>Build</span>
+                </div>
+                <p class="principle-body">
+                  不停留在收藏夹与文档阅读中。克隆、调试、容器化、反向代理、打通公网——只有真正跑在自己域名上的服务，才拥有验证真知的生命力。
+                </p>
+              </div>
+
+              <div class="principle-card">
+                <div class="principle-glyph">
+                  简 <span>Pure</span>
+                </div>
+                <p class="principle-body">
+                  杜绝过度抽象与无谓的复杂度。善用轻量级高效率的现代标准，减少依赖脆弱性，把加载速度、安全掌控度与纯净的美学留给最终用户。
+                </p>
+              </div>
+
+              <div class="principle-card">
+                <div class="principle-glyph">
+                  拓 <span>Expand</span>
+                </div>
+                <p class="principle-body">
+                  以生成式 AI 与 Agentic 工具为支点，持续拓宽个人的工程能力边界。让一个人在现代工具加持下，拥有比肩完整产研小队的交付效能。
+                </p>
+              </div>
+            </div>
+
+            <!-- Tech Stack Matrix -->
+            <div class="stack-container">
+              <div class="stack-category-group">
+                <h3 class="stack-cat-title">AI 智能体与提效生态</h3>
+                <div class="stack-pills-wrap">
+                  <span class="stack-item"><span class="stack-item-dot"></span>Cursor IDE</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>OpenCode CLI</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Claude 3.5 Sonnet</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>OpenAI GPT-4o / o1</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Ollama 本地大模型</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Dify 工作流编排</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Prompt 架构设计</span>
+                </div>
+              </div>
+
+              <div class="stack-category-group">
+                <h3 class="stack-cat-title">自建基础设施与云端运维</h3>
+                <div class="stack-pills-wrap">
+                  <span class="stack-item"><span class="stack-item-dot"></span>Docker &amp; Docker Compose</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Debian / Ubuntu Linux VPS</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Nginx / Caddy 反向代理</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Cloudflare CDN &amp; WAF</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Let's Encrypt 自动证书</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Bash / Shell 脚本自动化</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>SSH 密钥体系与硬化</span>
+                </div>
+              </div>
+
+              <div class="stack-category-group">
+                <h3 class="stack-cat-title">前端工程与持续交付</h3>
+                <div class="stack-pills-wrap">
+                  <span class="stack-item"><span class="stack-item-dot"></span>HTML5 / Modern CSS3</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Astro 静态框架</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>TypeScript / Modern JS</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Tailwind CSS</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>Git &amp; GitHub</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>GitHub Actions CI/CD</span>
+                  <span class="stack-item"><span class="stack-item-dot"></span>GitHub Pages / Vercel</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 04: 博客精选 (BLOG & WRITING) -->
+        <section class="section-padding" id="blog">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-tag">04 / 博客精选 WRITING</div>
+              <h2 class="section-title">
+                深入思考，沉淀<span class="serif-italic">硬核实操经验</span>
+              </h2>
+              <p class="section-subtitle">
+                所有的踩坑过程、架构选择和部署记录，我都在独立博客中详细还原。
+              </p>
+            </div>
+
+            <div class="blog-feature-card">
+              <div class="blog-feature-content">
+                <div class="blog-domain-pill">
+                  <span class="dot"></span>
+                  blog.linchuanbuild.cv
+                </div>
+
+                <h3 class="blog-headline">
+                  林川的独立技术博客 · Linchuan's Engineering Notes
+                </h3>
+
+                <p class="blog-subtext">
+                  在博客上，我记录从零配置独立服务器、自托管开源大模型、Astro 性能调优以及 AI Agent 自动交付中的真实实战笔记。每一篇文章都坚持“能复现、有逻辑、讲透细节”。
+                </p>
+
+                <!-- Article Previews -->
+                <div class="articles-preview-list">
+                  <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="article-preview-item">
+                    <div>
+                      <div class="article-meta">自建架构 · VPS 部署</div>
+                      <h4 class="article-title">在独立云主机上通过 Docker 反代运行开源微服务全流程</h4>
+                    </div>
+                    <span class="article-read-link">
+                      <span>阅读全文 ↗</span>
+                    </span>
+                  </a>
+
+                  <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="article-preview-item">
+                    <div>
+                      <div class="article-meta">前端性能 · 静态工程</div>
+                      <h4 class="article-title">从零搭建 Astro 极速技术博客与 GitHub Actions 自动化发布</h4>
+                    </div>
+                    <span class="article-read-link">
+                      <span>阅读全文 ↗</span>
+                    </span>
+                  </a>
+
+                  <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="article-preview-item">
+                    <div>
+                      <div class="article-meta">AI 工具链 · Agent 协同</div>
+                      <h4 class="article-title">用 Coding Agent 重塑日常开发：从想法到上线的效率跃迁</h4>
+                    </div>
+                    <span class="article-read-link">
+                      <span>阅读全文 ↗</span>
+                    </span>
+                  </a>
+                </div>
+
+                <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+                  <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    <span>前往访问博客 (blog.linchuanbuild.cv) ↗</span>
+                  </a>
+                  <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+                    <span>查看近期归档 ↗</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 05: 联系方式 (CONTACT) & FOOTER -->
+        <section class="contact-section" id="contact">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-tag">05 / 联系方式 CONTACT</div>
+              <h2 class="section-title">
+                Let’s <span class="serif-italic">build</span> together.
+              </h2>
+              <p class="section-subtitle">
+                无论是探讨开源项目部署、交流 AI 生产力工具，还是志同道合的技术探讨，都欢迎随时与我联系。
+              </p>
+            </div>
+
+            <div class="contact-grid">
+              <div class="contact-callout">
+                <h3 class="contact-big-title">
+                  保持好奇，<br />
+                  把每一个想法跑在公网上。
+                </h3>
+                <p class="contact-subtext">
+                  我喜欢与同样对技术充满热情、渴望动手实践的朋友交流。如果你正在尝试部署某个有趣的开源项目，或者对 AI 智能体工作流有独特的见解，期待你的来信。
+                </p>
+                <div class="contact-status-card">
+                  <span class="contact-status-dot"></span>
+                  <span class="contact-status-text">随时欢迎技术交流与开源协作</span>
+                </div>
+              </div>
+
+              <div class="contact-cards-list">
+                <!-- GitHub Card -->
+                <a href="https://github.com/wflbb123" target="_blank" rel="noopener noreferrer" class="contact-card">
+                  <div class="contact-card-left">
+                    <div class="contact-icon-box">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="contact-info-label">GitHub Profile</div>
+                      <div class="contact-info-value">github.com/wflbb123</div>
+                    </div>
+                  </div>
+                  <span class="contact-action-btn">访问 ↗</span>
+                </a>
+
+                <!-- Blog Card -->
+                <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="contact-card">
+                  <div class="contact-card-left">
+                    <div class="contact-icon-box">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="contact-info-label">Personal Blog</div>
+                      <div class="contact-info-value">blog.linchuanbuild.cv</div>
+                    </div>
+                  </div>
+                  <span class="contact-action-btn">阅读 ↗</span>
+                </a>
+
+                <!-- Email Card with Instant Copy -->
+                <div class="contact-card copy-email-btn" data-email="linchuanbuild@outlook.com" style="cursor: pointer;">
+                  <div class="contact-card-left">
+                    <div class="contact-icon-box">
+                      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      </svg>
+                    </div>
+                    <div>
+                      <div class="contact-info-label">Email Address</div>
+                      <div class="contact-info-value">linchuanbuild@outlook.com</div>
+                    </div>
+                  </div>
+                  <button type="button" class="contact-action-btn" aria-label="Copy Email">点击复制</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <footer class="footer-bottom">
+              <div class="footer-copy">
+                © 2026 林川BUILD (wflbb123). All rights reserved.
+              </div>
+              <div class="footer-motto">
+                <span>BLUE IS A DECISION</span> · BROWSE · BUILD · DEPLOY
+              </div>
+              <div>
+                <a href="#top" class="back-to-top">
+                  <span>回到顶部 ↑</span>
+                </a>
+              </div>
+            </footer>
+          </div>
+        </section>
+      </main>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-header">
+          <div class="brand">
+            <span class="brand-name">林川BUILD</span>
+          </div>
+          <button id="mobileClose" aria-label="Close Menu" style="color:#ffffff; padding:8px;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <ul class="drawer-links">
+          <li><a href="#about" class="drawer-link"><span class="num">01</span> 关于我 About</a></li>
+          <li><a href="#projects" class="drawer-link"><span class="num">02</span> 实操与项目 Projects</a></li>
+          <li><a href="#principles" class="drawer-link"><span class="num">03</span> 原则与工具栈 Stack</a></li>
+          <li><a href="#blog" class="drawer-link"><span class="num">04</span> 博客精选 Blog</a></li>
+          <li><a href="#contact" class="drawer-link"><span class="num">05</span> 联系方式 Contact</a></li>
+        </ul>
+
+        <div style="margin-top:auto; padding-top:40px;">
+          <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width:100%; justify-content:center;">
+            <span>访问博客 blog.linchuanbuild.cv ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Toast Feedback Element -->
+      <div id="toast" class="toast">已复制到剪贴板！</div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/main.js"></script>
   </body>
 </html>

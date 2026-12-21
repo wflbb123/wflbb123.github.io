@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — 页面迷失在星轨中 / 林川BUILD</title>
+    
+    <meta
+      name="description"
+      content="404 页面未找到 — 林川BUILD 的个人主页"
+    />
+    <meta name="theme-color" content="#010118" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="assets/style.css" />
+
+    <style>
+      .error-wrapper {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 40px 24px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .error-code {
+        font-size: clamp(6rem, 16vw, 11rem);
+        font-weight: 900;
+        line-height: 1;
+        letter-spacing: -0.04em;
+        background: linear-gradient(135deg, #ffffff 30%, #4d74ff 70%, #102cf4 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 12px;
+        text-shadow: 0 0 50px rgba(16, 44, 244, 0.4);
+      }
+
+      .error-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 16px;
+        background: rgba(16, 44, 244, 0.16);
+        border: 1px solid rgba(43, 75, 255, 0.35);
+        border-radius: var(--radius-full);
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #a5b4fc;
+        margin-bottom: 24px;
+      }
+
+      .error-title {
+        font-size: clamp(1.5rem, 3.2vw, 2.2rem);
+        font-weight: 800;
+        color: #ffffff;
+        margin-bottom: 16px;
+      }
+
+      .error-desc {
+        font-size: 1.05rem;
+        color: var(--text-secondary);
+        max-width: 520px;
+        line-height: 1.7;
+        margin-bottom: 36px;
+      }
+
+      .error-actions {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Ambient Starfield Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Deep Cosmic Lighting Orbs -->
+    <div class="ambient-lighting">
+      <div class="ambient-orb orb-primary"></div>
+      <div class="ambient-orb orb-secondary"></div>
+      <div class="ambient-orb orb-warm"></div>
+    </div>
+
+    <!-- Grid Overlay -->
+    <div class="grid-overlay"></div>
+
+    <div class="error-wrapper">
+      <div class="error-badge">
+        <span>✦</span> 404 NOT FOUND
+      </div>
+
+      <div class="error-code">404</div>
+
+      <h1 class="error-title">
+        页面已迷失在<span class="serif-italic">星轨深处</span>
+      </h1>
+
+      <p class="error-desc">
+        你访问的路径不存在或已被迁往新的域名。请检查链接地址是否正确，或返回林川BUILD的主页继续探索。
+      </p>
+
+      <div class="error-actions">
+        <a href="/" class="btn-primary">
+          <span>返回首页 ↗</span>
+        </a>
+        <a href="https://blog.linchuanbuild.cv" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          <span>访问我的博客 ↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/main.js"></script>
+  </body>
+</html>
